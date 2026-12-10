@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Generate a clean social card and verifiable launch-facts payload for any mint.
+Turn `key: value` lines about a coin into a hashed JSON record with a fixed Token-2022 step-name list, and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not draw a card, look up a mint or send anything.
 
 ## User flow
 

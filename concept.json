@@ -2,7 +2,7 @@
   "slug": "viral-mint-card",
   "name": "Viral Mint Card",
   "kind": "token",
-  "description": "Generate a clean social card and verifiable launch-facts payload for any mint.",
+  "description": "Static browser tool that turns key: value lines about a coin (name, symbol, supply, decimals) into a SHA-256 hashed JSON record with a fixed Token-2022 step list and a byte meter against Solana's 4,096-byte v1 limit. It draws no card, looks up no mint and launches no token.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

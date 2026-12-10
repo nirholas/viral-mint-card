@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "viral-mint-card"
-abstract: "Generate a clean social card and verifiable launch-facts payload for any mint."
+abstract: "Static browser tool that turns key: value lines about a coin (name, symbol, supply, decimals) into a SHA-256 hashed JSON record with a fixed Token-2022 step list and a byte meter against Solana's 4,096-byte v1 limit. It draws no card, looks up no mint and launches no token."
 repository-code: "https://github.com/nirholas/viral-mint-card"
-url: "https://three.ws"
+url: "https://nirholas.github.io/viral-mint-card/"
 authors:
   - name: three.ws
     website: "https://three.ws"
